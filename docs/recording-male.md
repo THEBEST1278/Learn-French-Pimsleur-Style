@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 713 recorded so far.
+For a man: these are the forms a man says. 0 of 729 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -913,3 +913,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `8c577c0b70` | travail | tra-VIE | example for ill: work |  |
 | `996c8da3ca` | maison | meh-ZOHN | name of s (letter) |  |
 | `7b7074fca3` | rose | rohz | example for s: rose; pink |  |
+
+## Short texts
+
+| File name | French | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `a2eb2f8958` | ouvert | too-VEHR | Signs in town: Open |  |
+| `7d20d89aae` | fermé aujourd'hui | fehr-MAY oh-zhoor-DWEE | Signs in town: Closed today |  |
+| `092ec58085` | sortie | sor-TEE | Signs in town: Exit |  |
+| `33493e49f8` | toilettes | twa-LET | Signs in town: Toilet |  |
+| `ef21f1b60d` | pharmacie | far-ma-SEE | Signs in town: Pharmacy |  |
+| `df581ee363` | salut! pardon, je suis en retard. | sa-LEW! par-DOHN, zhuh swee ahn ruh-TAR. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `92b0c159a9` | il pleut beaucoup. | eel pluh boh-KOO. | A friend who's late: It's raining a lot. |  |
+| `1665c9045b` | je suis dans le bus. | zhuh swee dahn luh bews. | A friend who's late: I'm on the bus. |  |
+| `8cd0e70211` | je suis au café dans dix minutes. | zhuh swee oh ka-FAY dahn dee mee-NEWT. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `e8ed96550e` | j'ai très faim! à plus tard! | zhay treh fan! a plew tar! | A friend who's late: I'm very hungry! See you soon! |  |
+| `c0d0e73720` | un jour, Julie est allée au marché. | uhn zhoor, zhew-LEE eh za-LAY oh mar-SHAY. | The lost wallet: One day Julie went to the market. |  |
+| `a034f20487` | tout à coup, elle a dit: "où est mon portefeuille?" | too a koo, el a dee: "oo eh mohn port-FUHY?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `f2f80479aa` | elle était très inquiète. | el ay-TEH treh zan-KYET. | The lost wallet: She was very worried. |  |
+| `2ab8df6791` | un homme a dit: "c'est votre portefeuille?" | uhn om a dee: "say votr port-FUHY?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `4f28a47cd0` | "oui! merci!" a dit Julie. | "wee! mehr-SEE!" a dee zhew-LEE. | The lost wallet: “Yes! Thank you!” said Julie. |  |
+| `606df014d2` | finalement, elle était contente. "Dieu merci!" | fee-nal-MAHN, el ay-TEH kohn-TAHNT. "dyuh mehr-SEE!" | The lost wallet: In the end she was happy. “Thank God!” |  |

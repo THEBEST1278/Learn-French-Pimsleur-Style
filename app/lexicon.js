@@ -636,3 +636,25 @@ return {
   "êtes": L("(you) are (polite)", ["are"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "Claire": { en: "Claire (a name)", match: ["claire"] },
+  "professeure": { en: "a teacher (a woman)", match: ["a teacher"] },
+  "musique": { en: "music", match: ["music"] },
+  "pain": { en: "bread", match: ["bread"] },
+  "lait": { en: "milk", match: ["milk"] },
+  "d'œufs": { en: "(some) eggs", match: ["eggs"] },
+  "n'achète": { en: "(don't) buy", match: ["buy"] },
+  "maintenant": { en: "now", match: ["now"] },
+  "beau": { en: "beautiful", match: ["beautiful"] },
+  "cuisine": { en: "the food, the cooking; a kitchen", match: ["the food"] },
+  "l'hôtel": { en: "the hotel", match: ["the hotel"] },
+  "cœur": { en: "heart (mon cœur: my dear)", match: [] },
+  "bois": { en: "drink!", match: ["drink"] },
+  "thé": { en: "tea", match: ["tea"] },
+  "prie": { en: "(I) pray", match: [] },
+  "Julie": { en: "Julie (a name)", match: ["julie"] },
+  "était": { en: "(he, she) was", match: ["was"] },
+  "homme": { en: "a man", match: ["a man"] },
+});

@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 713 recorded so far.
+For a woman: these are the forms a woman says. 0 of 746 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -913,3 +913,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `8c577c0b70` | travail | tra-VIE | example for ill: work |  |
 | `996c8da3ca` | maison | meh-ZOHN | name of s (letter) |  |
 | `7b7074fca3` | rose | rohz | example for s: rose; pink |  |
+
+## Short texts
+
+| File name | French | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `a2eb2f8958` | ouvert | too-VEHR | Signs in town: Open |  |
+| `7d20d89aae` | fermé aujourd'hui | fehr-MAY oh-zhoor-DWEE | Signs in town: Closed today |  |
+| `092ec58085` | sortie | sor-TEE | Signs in town: Exit |  |
+| `33493e49f8` | toilettes | twa-LET | Signs in town: Toilet |  |
+| `ef21f1b60d` | pharmacie | far-ma-SEE | Signs in town: Pharmacy |  |
+| `2a051ea546` | bonjour! je m'appelle Claire. | bohn-ZHOOR! zhuh ma-PEL klehr. | Claire introduces herself: Hello! My name is Claire. |  |
+| `4fcf2bb283` | j'habite à Paris. | zha-BEET a pa-REE. | Claire introduces herself: I live in Paris. |  |
+| `229aced006` | j'ai trente ans, et je suis professeure. | zhay trahn TAHN, ay zhuh swee pro-feh-SUHR. | Claire introduces herself: I'm thirty, and I'm a teacher. |  |
+| `30aa90d11e` | je suis mariée, et j'ai deux enfants. | zhuh swee ma-RYAY, ay zhay duh zahn-FAHN. | Claire introduces herself: I'm married and I have two children. |  |
+| `06b1ce224c` | j'aime la musique. | zhem la mew-ZEEK. | Claire introduces herself: I like music. |  |
+| `88cdc0f9df` | va au marché, s'il te plaît. | va oh mar-SHAY, seel tuh PLEH. | A shopping list: Please go to the market. |  |
+| `475d171d67` | on a besoin de pain, de lait et d'œufs. | ohn a buh-ZWAN duh pan, duh leh ay duh. | A shopping list: We need bread, milk and eggs. |  |
+| `128a8150b9` | et un kilo de tomates. | ay uhn kee-LOH duh to-MAT. | A shopping list: And a kilo of tomatoes. |  |
+| `739af8c7ba` | n'achète pas de poisson: c'est trop cher. | na-SHET pa duh pwa-SOHN: say troh shehr. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `9bbc5ca719` | merci! à ce soir. | mehr-SEE! a suh swar. | A shopping list: Thank you! See you this evening. |  |
+| `c589fd46e7` | salut! je suis à Lyon maintenant. | sa-LEW! zhuh swee a lyohn mant-NAHN. | A message from Lyon: Hi! I'm in Lyon now. |  |
+| `29cebcbca9` | c'est ma première fois ici, et c'est très beau. | say ma pruh-MYEHR fwa ee-SEE, ay say treh boh. | A message from Lyon: This is my first time here, and it's very beautiful. |  |
+| `dbd874c0a4` | hier, je suis allée au musée. | yehr, zhuh swee za-LAY oh mew-ZAY. | A message from Lyon: Yesterday I went to the museum. |  |
+| `3c0ad27835` | la cuisine est très bonne, et ce n'est pas cher. | la kwee-ZEEN eh treh bun, ay suh neh pa shehr. | A message from Lyon: The food is very good, and it's not expensive. |  |
+| `7b5cf88a2f` | demain il pleuvra, donc je reste à l'hôtel. | duh-MAN eel pluh-VRA, dohnk zhuh rest a loh-TEL. | A message from Lyon: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `68a7921ddb` | tu me manques! | tew muh mahnk! | A message from Lyon: I miss you! |  |
+| `07c1933c6c` | bonjour, mon cœur! comment ça va aujourd'hui? | bohn-ZHOOR, mohn kuhr! ko-MAHN sa va oh-zhoor-DWEE? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `87effa334e` | ta mère dit que tu as de la fièvre. | ta mehr dee kuh tew a duh la fyevr. | A message from Grandma: Your mum says you have a fever. |  |
+| `182ddd3327` | bois du thé et dors beaucoup. | bwa dew tay ay dor boh-KOO. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `bbaf22deb2` | ne va pas au travail demain. | nuh va pa oh tra-VIE duh-MAN. | A message from Grandma: Don't go to work tomorrow. |  |
+| `ecb73efe19` | je prie pour toi. | zhuh pree poor twa. | A message from Grandma: I'm praying for you. |  |
+| `87751f190b` | bon rétablissement! que Dieu te bénisse! | bohn ray-ta-blees-MAHN! kuh dyuh tuh bay-NEES! | A message from Grandma: Get well soon. God bless you! |  |
+| `c0d0e73720` | un jour, Julie est allée au marché. | uhn zhoor, zhew-LEE eh za-LAY oh mar-SHAY. | The lost wallet: One day Julie went to the market. |  |
+| `a034f20487` | tout à coup, elle a dit: "où est mon portefeuille?" | too a koo, el a dee: "oo eh mohn port-FUHY?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `f2f80479aa` | elle était très inquiète. | el ay-TEH treh zan-KYET. | The lost wallet: She was very worried. |  |
+| `2ab8df6791` | un homme a dit: "c'est votre portefeuille?" | uhn om a dee: "say votr port-FUHY?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `4f28a47cd0` | "oui! merci!" a dit Julie. | "wee! mehr-SEE!" a dee zhew-LEE. | The lost wallet: “Yes! Thank you!” said Julie. |  |
+| `606df014d2` | finalement, elle était contente. "Dieu merci!" | fee-nal-MAHN, el ay-TEH kohn-TAHNT. "dyuh mehr-SEE!" | The lost wallet: In the end she was happy. “Thank God!” |  |
