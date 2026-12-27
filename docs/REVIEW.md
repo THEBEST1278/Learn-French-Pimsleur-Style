@@ -42,3 +42,11 @@ These are the phrases the author is least sure of:
 | `apero` | *on prend l'apéro?*: natural as an invitation? |
 | `ac-broken` | *la clim ne marche pas*: natural? |
 | Pronunciation | The guide writes *un* as *uhn* and *in* as *an*, and il y a as *eel ee a*. Good defaults? |
+| All of B1 | Units 39 to 50, their conversations and the five longer texts: written by the author, not read by a native speaker yet. |
+| `what-were-you-like` | *tu étais comment, enfant?*: natural, or *comment tu étais, petit?* |
+| `so-you-know` | *pour que tu saches*: natural for a friendly "just so you know"? |
+| `hope-no-rain` | *j'espère qu'il ne va pas pleuvoir*: or *qu'il ne pleuvra pas*? |
+| `wish-could` | *j'aimerais pouvoir y aller*: natural? |
+| `have-receipt` | *j'ai le ticket de caisse*: still what people say in a shop? |
+| `let-me-know` | *tiens-moi au courant*: or *tu me diras*? |
+| `lord-thank-you` | *Seigneur, nous te remercions*: or *nous te rendons grâce*? |

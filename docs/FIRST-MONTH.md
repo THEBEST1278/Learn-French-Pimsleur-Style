@@ -34,6 +34,10 @@ Units 25 to 28 finish A1. Then A2 (Units 29 to 38) teaches the past and the futu
 patterns, all by ear. And learn a song: *Frère Jacques* is the easiest place to start, and
 *Il est né le divin enfant* is the one you'll hear every Christmas.
 
+B1 (Units 39 to 50) comes after that: how things used to be (*on vivait à la campagne*), wishes (*je veux que tu
+viennes*), what if (*si j'avais le temps, j'irais*), and real situations such as renting a place or a job interview.
+The conversations are longer. If the verbs feel like a lot, go back to Units 29 to 38 for a week first.
+
 ## Tips
 
 - **Always out loud.** Whispering or thinking the answer doesn't build the mouth memory you need.

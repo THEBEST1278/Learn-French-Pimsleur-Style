@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 746 recorded so far.
+For a woman: these are the forms a woman says. 0 of 1174 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -872,6 +872,469 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `da1c8ef0ba` | tout à coup, il a commencé à pleuvoir. | too ta koo, ee la ko-mahn-SAY a pluh-VWAR. | conversation: Suddenly it started to rain. |  |
 | `6d8db42dcd` | alors j'ai pris un taxi, et finalement je suis arrivée en retard! | a-LOR zhay pree zuhn tak-SEE, ay fee-nal-MAHN zhuh swee za-ree-VAY ahn ruh-TAR! | conversation: So I took a taxi, and in the end I arrived late! |  |
 
+## Unit 39 · How it used to be
+
+| File name | French | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `219cfd790a` | quand j'étais enfant | kahn zhay-TEH ahn-FAHN | when I was a child |  |
+| `28ad0ff2f8` | j'étais enfant | zhay-TEH ahn-FAHN | part of: when I was a child |  |
+| `b0136ce60c` | on vivait à la campagne | ohn vee-VEH a la kahn-PANY | we used to live in the countryside |  |
+| `4ada1e8ceb` | à la campagne | a la kahn-PANY | part of: we used to live in the countryside |  |
+| `e8869a7598` | avant, je jouais au foot | a-VAHN, zhuh zhoo-EH oh foot | I used to play soccer |  |
+| `ffded8a699` | je jouais au foot | zhuh zhoo-EH oh foot | part of: I used to play soccer |  |
+| `967f9fdf1e` | ma grand-mère cuisinait très bien | ma grahn-MEHR kwee-zee-NEH treh byan | my grandmother used to cook really well |  |
+| `285c41ce8a` | cuisinait très bien | kwee-zee-NEH treh byan | part of: my grandmother used to cook really well |  |
+| `751dd555dc` | il n'y avait pas internet | eel nee a-VEH pa an-tehr-NET | there was no internet |  |
+| `334e1cee10` | pas internet | pa an-tehr-NET | part of: there was no internet |  |
+| `a53baf0170` | on allait à la mer tous les étés | oh na-LEH a la mehr too lay zay-TAY | we used to go to the sea every summer |  |
+| `1a770142af` | tous les étés | too lay zay-TAY | part of: we used to go to the sea every summer |  |
+| `50ad1d8385` | tu étais comment, enfant? | tew ay-TEH ko-MAHN, ahn-FAHN? | what were you like as a child? |  |
+| `8f88adfbde` | j'étais très timide | zhay-TEH treh tee-MEED | I was very shy |  |
+| `8498bd0057` | très timide | treh tee-MEED | part of: I was very shy |  |
+| `e31c069931` | j'aimais les chevaux | zheh-MEH lay shuh-VOH | I used to like horses |  |
+| `4eb14e1cf5` | les chevaux | lay shuh-VOH | part of: I used to like horses |  |
+| `296fca7860` | ce n'est plus comme ça | suh neh plew kom sa | it's not like that anymore |  |
+| `518a69b04f` | plus comme ça | plew kom sa | part of: it's not like that anymore |  |
+| `313ba396c9` | je ne fume plus |  | example in the note for: it's not like that anymore |  |
+| `b1d374e1c7` | je me souviens de tout | zhuh muh soo-VYAN duh too | I remember everything |  |
+| `4b3546586a` | de tout | duh too | part of: I remember everything |  |
+| `f0c150ae1f` | tout a changé | too ta shahn-ZHAY | everything has changed |  |
+| `70e2be0fc2` | a changé | a shahn-ZHAY | part of: everything has changed |  |
+| `deeea99a35` | regarde, cette photo, c'est quand j'étais enfant. | ruh-GARD, set foh-TOH, say kahn zhay-TEH zahn-FAHN. | conversation: Look, this photo is from when I was a child. |  |
+| `e1e7483d4c` | c'est magnifique! vous habitiez où? | say ma-nyee-FEEK! voo za-bee-TYAY oo? | conversation: It's beautiful! Where did you live? |  |
+| `4592875506` | on vivait à la campagne, avec mes grands-parents. il n'y avait pas internet, pas de téléphone. | ohn vee-VEH a la kahn-PANY, a-VEK may grahn-pa-RAHN. eel nee a-VEH pa an-tehr-NET, pa duh tay-lay-FON. | conversation: We lived in the countryside, with my grandparents. There was no internet, no telephone. |  |
+| `1eba399313` | et qu'est-ce que vous faisiez? | ay kes kuh voo fuh-ZYAY? | conversation: And what did you do? |  |
+| `adf3438574` | on jouait dehors toute la journée. on allait à la rivière, et ma grand-mère cuisinait très bien. | ohn zhoo-EH duh-OR toot la zhoor-NAY. oh na-LEH a la ree-VYEHR, ay ma grahn-MEHR kwee-zee-NEH treh byan. | conversation: We played outside all day. We went to the river, and my grandmother cooked really well. |  |
+| `7fbe77f623` | et toi? tu étais comment, enfant? | ay twa? tew ay-TEH ko-MAHN, ahn-FAHN? | conversation: And you? What were you like as a child? |  |
+| `2c3d8ca8bb` | j'étais très timide, mais j'aimais les chevaux. | zhay-TEH treh tee-MEED, meh zheh-MEH lay shuh-VOH. | conversation: I was very shy, but I liked horses. |  |
+| `3633de3772` | et tu les aimes toujours? | ay tew lay zem too-ZHOOR? | conversation: And do you still like them? |  |
+| `178e3dcd93` | oui, mais maintenant j'habite en ville. ce n'est plus comme ça. | wee, meh mant-NAHN zha-BEET ahn veel. suh neh plew kom sa. | conversation: Yes, but now I live in the city. It's not like that anymore. |  |
+| `39e28bb7a2` | c'est vrai. tout a changé. | say vreh. too ta shahn-ZHAY. | conversation: That's true. Everything has changed. |  |
+| `1613899594` | mais vous vous souvenez de tout. | meh voo voo soov-NAY duh too. | conversation: But you remember everything. |  |
+| `8997350c1d` | de tout, Dieu merci. viens, je vais te montrer d'autres photos. | duh too, dyuh mehr-SEE. vyan, zhuh veh tuh mohn-TRAY dohtr foh-TOH. | conversation: Everything, thank God. Come, I'll show you more photos. |  |
+
+## Unit 40 · What was going on
+
+| File name | French | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `05af43a6cb` | je cuisinais quand tu as appelé | zhuh kwee-zee-NEH kahn tew a a-PLAY | I was cooking when you called |  |
+| `4f424ad9ab` | quand tu as appelé | kahn tew a a-PLAY | part of: I was cooking when you called |  |
+| `7088f22c67` | j'allais t'appeler | zha-LEH ta-PLAY | I was going to call you |  |
+| `93f5c15a59` | pendant que je dormais | pahn-DAHN kuh zhuh dor-MEH | while I was sleeping |  |
+| `9e3b8eeb53` | je dormais | zhuh dor-MEH | part of: while I was sleeping |  |
+| `efeeb2e559` | j'ai oublié | zhay oo-blee-YAY | I forgot |  |
+| `57f4cdffa0` | j'ai fait tomber mon téléphone | zhay feh tohn-BAY mohn tay-lay-FON | I dropped my phone |  |
+| `844f4edb7b` | mon téléphone | mohn tay-lay-FON | part of: I dropped my phone |  |
+| `f71ac13092` | je ne savais pas | zhuh nuh sa-VEH pa | I didn't know |  |
+| `f76e8cf5bd` | je savais pas |  | example in the note for: I didn't know |  |
+| `520098691d` | qu'est-ce que tu faisais? | kes kuh tew fuh-ZEH? | what were you doing? |  |
+| `73f717ea9b` | tu faisais? | tew fuh-ZEH? | part of: what were you doing? |  |
+| `a883cc7bc7` | je m'en suis rendu compte trop tard | zhuh mahn swee rahn-DEW kohnt troh tar | I realized too late |  |
+| `6329a36443` | trop tard | troh tar | part of: I realized too late |  |
+| `58e90901c2` | il y avait beaucoup de monde | eel ee a-VEH boh-KOO duh mohnd | there were a lot of people |  |
+| `503c5a43b4` | beaucoup de monde | boh-KOO duh mohnd | part of: there were a lot of people |  |
+| `f4a1dbc6ce` | personne ne me l'a dit | pehr-SON nuh muh la dee | nobody told me |  |
+| `4e720d9f47` | me l'a dit | muh la dee | part of: nobody told me |  |
+| `c4a1899fcf` | quand je suis sortie, il ne pleuvait plus | kahn zhuh swee sor-TEE, eel nuh pluh-VEH plew | when I left, it had stopped raining |  |
+| `736b0fd352` | il ne pleuvait plus | eel nuh pluh-VEH plew | part of: when I left, it had stopped raining |  |
+| `4ff1d307d1` | c'est pour ça que je suis arrivée en retard | say poor sa kuh zhuh swee za-ree-VAY ahn ruh-TAR | that's why I was late |  |
+| `5865d4b60b` | en retard | ahn ruh-TAR | part of: that's why I was late |  |
+| `a14db089e0` | enfin! qu'est-ce que tu faisais? | ahn-FAN! kes kuh tew fuh-ZEH? | conversation: Finally! What were you doing? |  |
+| `bd96da91b8` | pardon, j'allais t'appeler, mais j'ai fait tomber mon téléphone. | par-DOHN, zha-LEH ta-PLAY, meh zhay feh tohn-BAY mohn tay-lay-FON. | conversation: Sorry, I was going to call you, but I dropped my phone. |  |
+| `534e2d9305` | c'est pas vrai! où ça? | say pa vreh! oo sa? | conversation: No way! Where? |  |
+| `accff3c971` | dans le métro. il y avait beaucoup de monde, et je ne m'en suis pas rendu compte. | dahn luh may-TROH. eel ee a-VEH boh-KOO duh mohnd, ay zhuh nuh mahn swee pa rahn-DEW kohnt. | conversation: In the metro. There were a lot of people, and I didn't realize. |  |
+| `27e58cfb94` | oh là là! et tu l'as retrouvé? | oh la la! ay tew la ruh-troo-VAY? | conversation: Oh dear! And did you find it? |  |
+| `58b1c60afb` | oui. une dame l'a vu pendant que je sortais. | wee. ewn dam la vew pahn-DAHN kuh zhuh sor-TEH. | conversation: Yes. A lady saw it while I was getting off. |  |
+| `67946e3491` | heureusement. il y a encore des gens bien. | uh-ruhz-MAHN. eel ee a ahn-KOR day zhahn byan. | conversation: Luckily. There are still good people. |  |
+| `0f16017dd7` | oui, mais c'est pour ça que je suis arrivée en retard. et le film? | wee, meh say poor sa kuh zhuh swee za-ree-VAY ahn ruh-TAR. ay luh feelm? | conversation: Yes, but that's why I was late. And the movie? |  |
+| `ff028d7142` | il a déjà commencé, mais ce n'est pas grave. il pleuvait, et personne n'est arrivé à l'heure. | ee la day-ZHA ko-mahn-SAY, meh suh neh pa grav. eel pluh-VEH, ay pehr-SON neh ta-ree-VAY a luhr. | conversation: It already started, but it's no big deal. It was raining, and nobody arrived on time. |  |
+| `f190575dfb` | quand je suis sortie de chez moi, il ne pleuvait plus. | kahn zhuh swee sor-TEE duh sheh mwa, eel nuh pluh-VEH plew. | conversation: When I left my place, it had stopped raining. |  |
+| `254440808b` | allez, on y va. moi, j'achète le popcorn. | a-LAY, oh nee va. mwa, zha-SHET luh pop-KORN. | conversation: Come on, let's go. I'm buying the popcorn. |  |
+
+## Unit 41 · What had happened before
+
+| File name | French | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `661e61069d` | je n'avais jamais vu ça | zhuh na-VEH zha-MEH vew sa | I had never seen anything like it |  |
+| `cfdd8da56e` | jamais vu ça | zha-MEH vew sa | part of: I had never seen anything like it |  |
+| `7e4d79ffa2` | quand je suis arrivée, il était déjà parti | kahn zhuh swee za-ree-VAY, ee lay-TEH day-ZHA par-TEE | when I arrived, he had already left |  |
+| `7191295752` | il était déjà parti | ee lay-TEH day-ZHA par-TEE | part of: when I arrived, he had already left |  |
+| `27a06dc5c5` | j'avais déjà mangé | zha-VEH day-ZHA mahn-ZHAY | I had already eaten |  |
+| `930781d3c6` | j'avais laissé la clé à l'intérieur | zha-VEH leh-SAY la klay a lan-tay-RYUHR | I had left the key inside |  |
+| `68a7661e8e` | à l'intérieur | a lan-tay-RYUHR | part of: I had left the key inside |  |
+| `e2f2f4a5b3` | je n'avais pas chargé mon téléphone | zhuh na-VEH pa shar-ZHAY mohn tay-lay-FON | I hadn't charged my phone |  |
+| `fa88f6436a` | tu me l'avais promis | tew muh la-VEH pro-MEE | you had promised me |  |
+| `62217a4115` | on avait rendez-vous à six heures | oh na-VEH rahn-day-VOO a see ZUHR | we had agreed to meet at six |  |
+| `b95c094a61` | à six heures | a see ZUHR | part of: we had agreed to meet at six |  |
+| `e7c67666d7` | je suis ici depuis deux ans | zhuh swee zee-SEE duh-PWEE duh ZAHN | I've been here for two years |  |
+| `d4e5132f0c` | depuis deux ans | duh-PWEE duh ZAHN | part of: I've been here for two years |  |
+| `62d599ee22` | ça fait longtemps que je ne t'ai pas vu | sa feh lohn-TAHN kuh zhuh nuh tay pa vew | I haven't seen you in a long time |  |
+| `a11f4b1acf` | je ne t'ai pas vu | zhuh nuh tay pa vew | part of: I haven't seen you in a long time |  |
+| `463115cd9d` | je viens d'arriver | zhuh vyan da-ree-VAY | I've just arrived |  |
+| `458009914c` | je n'ai pas encore fini | zhuh neh pa zahn-KOR fee-NEE | I haven't finished yet |  |
+| `4a3c6fa57e` | pas encore fini | pa zahn-KOR fee-NEE | part of: I haven't finished yet |  |
+| `e902226603` | tu apprends le français depuis combien de temps? | tew a-PRAHN luh frahn-SEH duh-PWEE kohn-BYAN duh tahn? | how long have you been learning French? |  |
+| `1a5e368297` | depuis combien de temps? | duh-PWEE kohn-BYAN duh tahn? | part of: how long have you been learning French? |  |
+| `f5b7b5216d` | salut! ça fait longtemps que je ne t'ai pas vu! | sa-LEW! sa feh lohn-TAHN kuh zhuh nuh tay pa vew! | conversation: Hi! I haven't seen you in a long time! |  |
+| `8af2c54d40` | quelle surprise! je viens d'arriver à Lyon. | kel sewr-PREEZ! zhuh vyan da-ree-VAY a lyohn. | conversation: What a surprise! I've just arrived in Lyon. |  |
+| `e84fce3790` | moi, je suis ici depuis deux ans. je ne te l'avais pas dit? | mwa, zhuh swee zee-SEE duh-PWEE duh ZAHN. zhuh nuh tuh la-VEH pa dee? | conversation: I've been here for two years. Hadn't I told you? |  |
+| `bd8514119d` | non, je ne savais pas. la dernière fois, on avait rendez-vous à six heures... | nohn, zhuh nuh sa-VEH pa. la dehr-NYEHR fwa, oh na-VEH rahn-day-VOO a see ZUHR... | conversation: No, I didn't know. Last time, we had agreed to meet at six... |  |
+| `188f1daef1` | ah oui! et quand je suis arrivée, tu étais déjà parti. | a wee! ay kahn zhuh swee za-ree-VAY, tew ay-TEH day-ZHA par-TEE. | conversation: Oh yes! And when I arrived, you had already left. |  |
+| `f298249559` | je t'ai attendu une heure. tu me l'avais promis! | zhuh tay a-tahn-DEW ewn UHR. tew muh la-VEH pro-MEE! | conversation: I waited for you for an hour. You had promised me! |  |
+| `a6514e830e` | désolé. je n'avais pas chargé mon téléphone, et j'avais laissé mes clés à l'intérieur. | day-zo-LAY. zhuh na-VEH pa shar-ZHAY mohn tay-lay-FON, ay zha-VEH leh-SAY may klay a lan-tay-RYUHR. | conversation: Sorry. I hadn't charged my phone, and I had left my keys inside. |  |
+| `83f2f5d96d` | ce n'est pas grave. tu as déjà mangé? | suh neh pa grav. tew a day-ZHA mahn-ZHAY? | conversation: It's okay. Have you eaten yet? |  |
+| `e4a4c1d440` | pas encore. tu connais les bouchons? | pa zahn-KOR. tew ko-NEH lay boo-SHOHN? | conversation: Not yet. Do you know the bouchons? |  |
+| `1a09c4c802` | non, qu'est-ce que c'est? | nohn, kes kuh say? | conversation: No, what are they? |  |
+| `9ada03d02b` | des petits restaurants de Lyon. viens, cette fois, c'est moi qui paie. | day puh-TEE res-to-RAHN duh lyohn. vyan, set fwa, say mwa kee peh. | conversation: Little restaurants in Lyon. Come on, this time it's on me. |  |
+
+## Unit 42 · Wishes and hopes
+
+| File name | French | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `3aa0c2e118` | je veux que tu viennes | zhuh vuh kuh tew vyen | I want you to come |  |
+| `5730ab6c53` | que tu viennes | kuh tew vyen | part of: I want you to come |  |
+| `f6c9fad843` | j'espère que tu vas bien | zhes-PEHR kuh tew va byan | I hope you're well |  |
+| `91f2d6c5e2` | tu vas bien | tew va byan | part of: I hope you're well |  |
+| `e547dddb18` | j'espère qu'il ne va pas pleuvoir | zhes-PEHR keel nuh va pa pluh-VWAR | I hope it doesn't rain |  |
+| `3894bc6353` | il ne va pas pleuvoir | eel nuh va pa pluh-VWAR | part of: I hope it doesn't rain |  |
+| `8bab827ac6` | j'ai besoin que tu m'aides | zhay buh-ZWAN kuh tew med | I need you to help me |  |
+| `776c8d853c` | que tu m'aides | kuh tew med | part of: I need you to help me |  |
+| `d3ae89fd83` | tu veux que je t'emmène? | tew vuh kuh zhuh tahn-MEN? | do you want me to give you a ride? |  |
+| `6be56f9136` | que je t'emmène? | kuh zhuh tahn-MEN? | part of: do you want me to give you a ride? |  |
+| `6499074aab` | je suis contente que tu sois là | zhuh swee kohn-TAHNT kuh tew swa la | I'm glad you're here |  |
+| `06a46dda83` | que tu sois là | kuh tew swa la | part of: I'm glad you're here |  |
+| `7e560f2e85` | il vaut mieux que tu te reposes | eel voh myuh kuh tew tuh ruh-POHZ | you'd better rest |  |
+| `1683119f36` | que tu te reposes | kuh tew tuh ruh-POHZ | part of: you'd better rest |  |
+| `d5ab2e29d2` | repose-toi bien | ruh-pohz-TWA byan | rest well |  |
+| `b2912c34e9` | bon voyage | bohn vwa-YAZH | have a good trip |  |
+| `9103b8b123` | je ne veux pas que tu partes | zhuh nuh vuh pa kuh tew part | I don't want you to go |  |
+| `8fed9dd4d6` | que tu partes | kuh tew part | part of: I don't want you to go |  |
+| `686224b785` | dis-lui de m'appeler | dee-LWEE duh ma-PLAY | tell him to call me |  |
+| `fc5a3ea1ab` | de m'appeler | duh ma-PLAY | part of: tell him to call me |  |
+| `4cc535883a` | pour que tu saches | poor kuh tew sash | just so you know |  |
+| `af8a923986` | tu as tout? tu veux que je t'emmène à la gare? | tew a too? tew vuh kuh zhuh tahn-MEN a la gar? | conversation: Do you have everything? Do you want me to take you to the station? |  |
+| `57f9984c61` | oui, je veux bien. j'espère qu'il n'y a pas de grève. | wee, zhuh vuh byan. zhes-PEHR keel nee a pa duh grev. | conversation: Yes, please. I hope there isn't a strike. |  |
+| `87edc15ef3` | j'espère aussi. ton train part à quelle heure? | zhes-PEHR oh-SEE. tohn tran par a kel UHR? | conversation: I hope so too. What time does your train leave? |  |
+| `c1418e3322` | à neuf heures. j'ai besoin que tu m'aides avec cette valise. | a nuh VUHR. zhay buh-ZWAN kuh tew med a-VEK set va-LEEZ. | conversation: At nine. I need you to help me with this suitcase. |  |
+| `0a6373a1b1` | bien sûr. je ne veux pas que tu partes, tu sais. | byan sewr. zhuh nuh vuh pa kuh tew part, tew seh. | conversation: Of course. I don't want you to go, you know. |  |
+| `0573ff2f48` | moi non plus, je ne veux pas partir. je veux que tu viennes me voir. | mwa nohn plew, zhuh nuh vuh pa par-TEER. zhuh vuh kuh tew vyen muh vwar. | conversation: I don't want to leave either. I want you to come and see me. |  |
+| `0364f08e58` | je te le promets. ma mère a fait des sandwichs, pour que tu manges dans le train. | zhuh tuh luh pro-MEH. ma mehr a feh day sahn-DWEETSH, poor kuh tew mahnzh dahn luh tran. | conversation: I promise. My mom made some sandwiches, so you can eat on the train. |  |
+| `8023efeb5c` | elle est trop gentille! dis-lui merci beaucoup. | el eh troh zhahn-TEEY! dee-LWEE mehr-SEE boh-KOO. | conversation: She's so sweet! Tell her thank you very much. |  |
+| `08f4303aaa` | appelle-moi quand tu arrives, pour que je ne m'inquiète pas. | a-pel-MWA kahn tew a-REEV, poor kuh zhuh nuh man-KYET pa. | conversation: Call me when you arrive, so I don't worry. |  |
+| `d767b95a3b` | oui. je suis contente qu'on soit amis. | wee. zhuh swee kohn-TAHNT kohn swa ta-MEE. | conversation: I will. I'm glad we're friends. |  |
+| `940294e1c6` | moi aussi. bon voyage! que Dieu te garde. | mwa oh-SEE. bohn vwa-YAZH! kuh dyuh tuh gard. | conversation: Me too. Have a good trip! God keep you. |  |
+
+## Unit 43 · Saying what you think
+
+| File name | French | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `2d67e9bb03` | d'après moi | da-PREH mwa | if you ask me |  |
+| `59fb225cdb` | je crois que oui | zhuh krwa kuh wee | I believe so |  |
+| `6fa32c23f7` | que oui | kuh wee | part of: I believe so |  |
+| `fde4afaf3c` | je crois que non |  | example in the note for: I believe so |  |
+| `213358e89f` | je ne pense pas que ce soit une bonne idée | zhuh nuh pahns pa kuh suh swa ewn bun ee-DAY | I don't think it's a good idea |  |
+| `5ac30ebfca` | une bonne idée | ewn bun ee-DAY | part of: I don't think it's a good idea |  |
+| `030e04e644` | je ne suis pas d'accord avec toi | zhuh nuh swee pa da-KOR a-VEK twa | I don't agree with you |  |
+| `a3005d6b67` | avec toi | a-VEK twa | part of: I don't agree with you |  |
+| `43608b0644` | ça dépend | sa day-PAHN | it depends |  |
+| `f57118ab16` | d'un côté c'est bien, de l'autre c'est cher | duhn koh-TAY say byan, duh lohtr say shehr | on one hand it's good, on the other it's expensive |  |
+| `0741b5165d` | de l'autre c'est cher | duh lohtr say shehr | part of: on one hand it's good, on the other it's expensive |  |
+| `f2015726c5` | je suis sûre | zhuh swee sewr | I'm sure |  |
+| `9219946087` | c'est vrai, mais ce n'est pas si facile | say vreh, meh suh neh pa see fa-SEEL | it's true, but it's not that easy |  |
+| `4b2dcbba4a` | pas si facile | pa see fa-SEEL | part of: it's true, but it's not that easy |  |
+| `ed9a9e5f1f` | je doute qu'il vienne | zhuh doot keel vyen | I doubt he'll come |  |
+| `b9e0dd5998` | qu'il vienne | keel vyen | part of: I doubt he'll come |  |
+| `878eb2d55c` | même si c'est difficile | mem see say dee-fee-SEEL | even if it's hard |  |
+| `a740aef41a` | j'ai changé d'avis | zhay shahn-ZHAY da-VEE | I changed my mind |  |
+| `82f1778376` | ça vaut la peine d'essayer | sa voh la pen deh-seh-YAY | it's worth trying |  |
+| `576b1afeaf` | d'essayer | deh-seh-YAY | part of: it's worth trying |  |
+| `b33bbb7dfc` | tu en penses quoi? c'est mieux de vivre à Paris ou dans un village? | tew ahn pahns kwa? say myuh duh veevr a pa-REE oo dahn zuhn vee-LAZH? | conversation: What do you think? Is it better to live in Paris or in a village? |  |
+| `ebf35df31f` | ça dépend. d'après moi, un village est plus calme. | sa day-PAHN. da-PREH mwa, uhn vee-LAZH eh plew kalm. | conversation: It depends. If you ask me, a village is quieter. |  |
+| `1d105ae95c` | je ne suis pas d'accord avec toi. dans un village, il n'y a pas de travail. | zhuh nuh swee pa da-KOR a-VEK twa. dahn zuhn vee-LAZH, eel nee a pa duh tra-VIE. | conversation: I don't agree with you. In a village, there's no work. |  |
+| `27893585fc` | c'est vrai, mais je ne pense pas que ce soit si difficile. beaucoup de gens travaillent chez eux. | say vreh, meh zhuh nuh pahns pa kuh suh swa see dee-fee-SEEL. boh-KOO duh zhahn tra-VIE sheh zuh. | conversation: That's true, but I don't think it's that hard. A lot of people work from home. |  |
+| `0580df1ac2` | d'un côté, oui. de l'autre, internet ne marche pas bien. | duhn koh-TAY, wee. duh lohtr, an-tehr-NET nuh marsh pa byan. | conversation: On one hand, yes. On the other, the internet doesn't work well. |  |
+| `c6dfef2ff7` | tu es sûr? dans le village de ma tante, ça marche très bien. | tew eh sewr? dahn luh vee-LAZH duh ma tahnt, sa marsh treh byan. | conversation: Are you sure? In my aunt's village it works very well. |  |
+| `04fc7f2d6f` | bon, je crois que tu as raison. et tu ne t'ennuies pas? | bohn, zhuh krwa kuh tew a reh-ZOHN. ay tew nuh tahn-NWEE pa? | conversation: Well, I think you're right. And don't you get bored? |  |
+| `0a876ce8eb` | non. les gens se parlent, et tout le monde se connaît. | nohn. lay zhahn suh parl, ay too luh mohnd suh ko-NEH. | conversation: No. People talk to each other, and everyone knows each other. |  |
+| `3a4288e5da` | c'est ça, le problème! tout le monde sait tout! | say sa, luh pro-BLEM! too luh mohnd seh too! | conversation: That's the problem! Everyone knows everything! |  |
+| `c284ff1864` | c'est vrai! mais ça vaut la peine d'essayer. | say vreh! meh sa voh la pen deh-seh-YAY. | conversation: That's true! But it's worth trying. |  |
+| `5523a0f73e` | je vais peut-être changer d'avis. mais seulement pour le fromage! | zhuh veh puh-TETR shahn-ZHAY da-VEE. meh suhl-MAHN poor luh fro-MAZH! | conversation: Maybe I'll change my mind. But only for the cheese! |  |
+
+## Unit 44 · If I could
+
+| File name | French | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `b71b4362bc` | si j'avais le temps, j'irais | see zha-VEH luh tahn, zhee-REH | if I had time, I would go |  |
+| `9dee6d848c` | j'irais | zhee-REH | part of: if I had time, I would go |  |
+| `b10698230a` | si j'étais toi | see zhay-TEH twa | if I were you |  |
+| `86eb30ef78` | à ta place |  | example in the note for: if I were you |  |
+| `84619f3a5e` | j'aimerais voyager plus | zhem-REH vwa-ya-ZHAY plews | I'd like to travel more |  |
+| `f0f5845246` | voyager plus | vwa-ya-ZHAY plews | part of: I'd like to travel more |  |
+| `326e3ce5dc` | qu'est-ce que tu ferais? | kes kuh tew fuh-REH? | what would you do? |  |
+| `7b182777f7` | tu ferais? | tew fuh-REH? | part of: what would you do? |  |
+| `e72e440e17` | si je pouvais, je vivrais ici | see zhuh poo-VEH, zhuh vee-VREH ee-SEE | if I could, I would live here |  |
+| `2007c1209b` | je vivrais ici | zhuh vee-VREH ee-SEE | part of: if I could, I would live here |  |
+| `cf8d1bbddc` | j'aimerais pouvoir y aller | zhem-REH poo-VWAR ee a-LAY | I wish I could go |  |
+| `808f30cd88` | pouvoir y aller | poo-VWAR ee a-LAY | part of: I wish I could go |  |
+| `cdd38e0646` | tu devrais te reposer | tew duh-VREH tuh ruh-poh-ZAY | you should rest |  |
+| `bbad629ff9` | te reposer | tuh ruh-poh-ZAY | part of: you should rest |  |
+| `6e47e2c32d` | on pourrait y aller ensemble | ohn poo-REH ee a-LAY ahn-SAHNBL | we could go together |  |
+| `7cf671925c` | y aller ensemble | ee a-LAY ahn-SAHNBL | part of: we could go together |  |
+| `5f9a91765b` | si tu me l'avais dit | see tew muh la-VEH dee | if you had told me |  |
+| `10ba624fd4` | ça aurait été mieux | sa oh-REH tay-TAY myuh | it would have been better |  |
+| `65dbdfc5eb` | s'il fait beau, on ira au parc | seel feh boh, oh nee-RA oh park | if the weather is nice, we'll go to the park |  |
+| `49ddbc776c` | on ira au parc | oh nee-RA oh park | part of: if the weather is nice, we'll go to the park |  |
+| `996449551c` | ce serait génial | suh suh-REH zhay-NYAL | it would be great |  |
+| `535aa2f7a7` | si tu avais un million d'euros, qu'est-ce que tu ferais? | see tew a-VEH zuhn mee-LYOHN duh-ROH, kes kuh tew fuh-REH? | conversation: If you had a million euros, what would you do? |  |
+| `4cf0ae9869` | oh là là! d'abord, je voyagerais dans toute la France. | oh la la! da-BOR, zhuh vwa-yazh-REH dahn toot la frahns. | conversation: Wow! First, I would travel all over France. |  |
+| `48449948aa` | et tu irais où? | ay tew ee-REH oo? | conversation: And where would you go? |  |
+| `190d238cbe` | si je pouvais, je vivrais un an en Provence, près de la mer. | see zhuh poo-VEH, zhuh vee-VREH zuhn nahn ahn pro-VAHNS, preh duh la mehr. | conversation: If I could, I would live in Provence for a year, near the sea. |  |
+| `bfc1bbb42e` | si j'étais toi, j'achèterais une maison. | see zhay-TEH twa, zha-shet-REH zewn meh-ZOHN. | conversation: If I were you, I would buy a house. |  |
+| `6de5f2afe8` | ce serait génial. et toi, tu ferais quoi? | suh suh-REH zhay-NYAL. ay twa, tew fuh-REH kwa? | conversation: It would be great. And you, what would you do? |  |
+| `ba4187d572` | j'achèterais une maison à ma mère. et j'aiderais les gens de mon église. | zha-shet-REH zewn meh-ZOHN a ma mehr. ay zhed-REH lay zhahn duh moh nay-GLEEZ. | conversation: I would buy my mother a house. And I would help the people from my church. |  |
+| `2417285155` | c'est beau. tu devrais l'écrire. | say boh. tew duh-VREH lay-KREER. | conversation: That's beautiful. You should write it down. |  |
+| `16dfca041f` | et tu travaillerais? | ay tew tra-vie-REH? | conversation: And would you work? |  |
+| `470f6db679` | oui, mais moins. j'aimerais avoir plus de temps. | wee, meh mwan. zhem-REH za-VWAR plews duh tahn. | conversation: Yes, but less. I'd like to have more time. |  |
+| `9016457a93` | bon, on n'a pas un million, mais s'il fait beau samedi, on pourrait aller à la plage. | bohn, ohn na pa zuhn mee-LYOHN, meh seel feh boh sam-DEE, ohn poo-REH ta-LAY a la plazh. | conversation: Well, we don't have a million, but if the weather is nice on Saturday, we could go to the beach. |  |
+| `a199872db1` | ça marche! ça, c'est possible. | sa marsh! sa, say po-SEEBL. | conversation: Deal! That we can do. |  |
+
+## Unit 45 · Renting a place
+
+| File name | French | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `e4df3411d0` | je cherche un appartement | zhuh shehrsh uh na-par-tuh-MAHN | I'm looking for an apartment |  |
+| `605b115249` | un appartement | uh na-par-tuh-MAHN | part of: I'm looking for an apartment |  |
+| `992a027022` | le loyer est de combien par mois? | luh lwa-YAY eh duh kohn-BYAN par mwa? | how much is the rent per month? |  |
+| `572cbdc8fa` | combien par mois? | kohn-BYAN par mwa? | part of: how much is the rent per month? |  |
+| `a39726aaf1` | c'est meublé? | say muh-BLAY? | is it furnished? |  |
+| `3051038bb5` | les charges sont comprises? | lay sharzh sohn kohn-PREEZ? | are the bills included? |  |
+| `a1a41a2b07` | sont comprises? | sohn kohn-PREEZ? | part of: are the bills included? |  |
+| `9679943514` | la caution est de combien? | la koh-SYOHN eh duh kohn-BYAN? | how much is the deposit? |  |
+| `918e89f0f2` | de combien? | duh kohn-BYAN? | part of: how much is the deposit? |  |
+| `e23989a729` | quand est-ce que je peux le visiter? | kahn es kuh zhuh puh luh vee-zee-TAY? | when can I see it? |  |
+| `38c6ac7ffd` | je peux le visiter? | zhuh puh luh vee-zee-TAY? | part of: when can I see it? |  |
+| `cf2645a195` | il y a deux chambres | eel ee a duh shahnbr | it has two bedrooms |  |
+| `1710360bca` | deux chambres | duh shahnbr | part of: it has two bedrooms |  |
+| `d75136256a` | il y a beaucoup de bruit | eel ee a boh-KOO duh brwee | there's a lot of noise |  |
+| `29dd7d374d` | beaucoup de bruit | boh-KOO duh brwee | part of: there's a lot of noise |  |
+| `981cfe8876` | les animaux sont acceptés? | lay za-nee-MOH sohn ak-sep-TAY? | are pets allowed? |  |
+| `d053b4d9b8` | sont acceptés? | sohn ak-sep-TAY? | part of: are pets allowed? |  |
+| `9b149d9ae6` | le frigo est tombé en panne | luh free-GOH eh tohn-BAY ahn pan | the fridge broke down |  |
+| `be5dc98763` | tombé en panne | tohn-BAY ahn pan | part of: the fridge broke down |  |
+| `0e00744134` | j'aimerais que vous le répariez | zhem-REH kuh voo luh ray-pa-RYAY | I'd like you to fix it |  |
+| `77aaecc641` | que vous le répariez | kuh voo luh ray-pa-RYAY | part of: I'd like you to fix it |  |
+| `804db4c6fc` | je veux lire le contrat avant de signer | zhuh vuh leer luh kohn-TRA a-VAHN duh see-NYAY | I want to read the contract before signing |  |
+| `3dba2ff220` | avant de signer | a-VAHN duh see-NYAY | part of: I want to read the contract before signing |  |
+| `09ae5af2f5` | bonjour, j'appelle pour l'appartement. il est toujours disponible? | bohn-ZHOOR, zha-PEL poor la-par-tuh-MAHN. ee leh too-ZHOOR dee-spo-NEEBL? | conversation: Hello, I'm calling about the apartment. Is it still available? |  |
+| `47220e15ff` | oui, toujours. il y a deux chambres et une salle de bains. | wee, too-ZHOOR. eel ee a duh shahnbr ay ewn sal duh ban. | conversation: Yes, it is. There are two bedrooms and a bathroom. |  |
+| `a02ae0b445` | huit cents euros. et la caution, c'est un mois de loyer. | wee sahn zuh-ROH. ay la koh-SYOHN, say tuhn mwa duh lwa-YAY. | conversation: Eight hundred euros. And the deposit is one month's rent. |  |
+| `94aab1ee96` | l'eau, oui. l'électricité et le gaz, non. | loh, wee. lay-lek-tree-see-TAY ay luh gaz, nohn. | conversation: Water, yes. Electricity and gas, no. |  |
+| `b6c8993802` | c'est meublé? et les animaux sont acceptés? j'ai un chat. | say muh-BLAY? ay lay za-nee-MOH sohn ak-sep-TAY? zhay uhn sha. | conversation: Is it furnished? And are pets allowed? I have a cat. |  |
+| `1061719ed6` | il y a un frigo et une cuisinière. un chat, d'accord, mais pas de chien. | eel ee a uhn free-GOH ay ewn kwee-zee-NYEHR. uhn sha, da-KOR, meh pa duh shyan. | conversation: There's a fridge and a stove. A cat is fine, but no dogs. |  |
+| `9f568e118d` | parfait. la rue est calme? j'ai du mal à dormir quand il y a du bruit. | par-FEH. la rew eh kalm? zhay dew mal a dor-MEER kahn teel ee a dew brwee. | conversation: Perfect. Is the street quiet? I have trouble sleeping when there's noise. |  |
+| `09ab8c1b4a` | très calme. vous voulez le visiter? | treh kalm. voo voo-LAY luh vee-zee-TAY? | conversation: Very quiet. Do you want to come and see it? |  |
+| `2e586d81d8` | oui. demain après-midi, c'est possible? | wee. duh-MAN a-preh-mee-DEE, say po-SEEBL? | conversation: Yes. Is tomorrow afternoon possible? |  |
+| `ae595f1a22` | bien sûr, à cinq heures. je vous envoie l'adresse. | byan sewr, a san KUHR. zhuh voo zahn-VWA la-DRES. | conversation: Of course, at five. I'll send you the address. |  |
+
+## Unit 46 · Work and interviews
+
+| File name | French | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `63000754f6` | je cherche du travail | zhuh shehrsh dew tra-VIE | I'm looking for work |  |
+| `b356b3cdd7` | du travail | dew tra-VIE | part of: I'm looking for work |  |
+| `126b35dff7` | j'ai un entretien demain | zhay uh nahn-truh-TYAN duh-MAN | I have an interview tomorrow |  |
+| `335408b6c1` | j'ai de l'expérience dans la vente | zhay duh lek-spay-RYAHNS dahn la vahnt | I have experience in sales |  |
+| `0389615253` | dans la vente | dahn la vahnt | part of: I have experience in sales |  |
+| `3cd1423888` | j'ai travaillé trois ans dans une banque | zhay tra-va-YAY trwa ZAHN dahn zewn bahnk | I worked at a bank for three years |  |
+| `a6c3233db2` | dans une banque | dahn zewn bahnk | part of: I worked at a bank for three years |  |
+| `0dede893dd` | j'apprends vite | zha-PRAHN veet | I learn fast |  |
+| `d683072e2e` | quels sont les horaires? | kel sohn lay zoh-REHR? | what are the hours? |  |
+| `69cf410c7f` | les horaires? | lay zoh-REHR? | part of: what are the hours? |  |
+| `2e36740705` | quel est le salaire? | kel eh luh sa-LEHR? | what's the salary? |  |
+| `d903c3a7ff` | le salaire? | luh sa-LEHR? | part of: what's the salary? |  |
+| `13928a108a` | je m'entends bien avec les gens | zhuh mahn-TAHN byan a-VEK lay zhahn | I get along well with people |  |
+| `b829f91fd2` | avec les gens | a-VEK lay zhahn | part of: I get along well with people |  |
+| `b6a97fef65` | quand est-ce que je pourrais commencer? | kahn es kuh zhuh poo-REH ko-mahn-SAY? | when could I start? |  |
+| `232ff14816` | je pourrais commencer? | zhuh poo-REH ko-mahn-SAY? | part of: when could I start? |  |
+| `e228ae012d` | j'ai démissionné | zhay day-mee-syo-NAY | I quit my job |  |
+| `ed9a4bea0c` | on a une réunion à dix heures | oh na ewn ray-ew-NYOHN a dee ZUHR | we have a meeting at ten |  |
+| `cb4db47d19` | à dix heures | a dee ZUHR | part of: we have a meeting at ten |  |
+| `ee8167f4f7` | je suis responsable d'une équipe | zhuh swee reh-spohn-SABL dewn ay-KEEP | I'm in charge of a team |  |
+| `ef4358c15f` | d'une équipe | dewn ay-KEEP | part of: I'm in charge of a team |  |
+| `d2fe37487a` | bonjour. asseyez-vous. parlez-moi de vous. | bohn-ZHOOR. a-seh-yay-VOO. par-lay-MWA duh voo. | conversation: Good morning. Have a seat. Tell me about yourself. |  |
+| `1be48c318e` | merci. j'ai travaillé trois ans dans un hôtel, et j'ai de l'expérience dans la vente. | mehr-SEE. zhay tra-va-YAY trwa ZAHN dahn zuhn noh-TEL, ay zhay duh lek-spay-RYAHNS dahn la vahnt. | conversation: Thank you. I worked at a hotel for three years, and I have experience in sales. |  |
+| `477b85e878` | et pourquoi est-ce que vous voulez travailler avec nous? | ay poor-KWA es kuh voo voo-LAY tra-va-YAY a-VEK noo? | conversation: And why do you want to work with us? |  |
+| `62f2d27ff1` | parce que je m'entends bien avec les gens, et que j'aime aider. | pars kuh zhuh mahn-TAHN byan a-VEK lay zhahn, ay kuh zhem eh-DAY. | conversation: Because I get along well with people, and I like helping. |  |
+| `6e38a773f9` | très bien. vous parlez anglais? | treh byan. voo par-LAY zahn-GLEH? | conversation: Very good. Do you speak English? |  |
+| `3511b6d1b2` | oui, et français. je fais encore des erreurs, mais j'apprends vite. | wee, ay frahn-SEH. zhuh feh ahn-KOR day zeh-RUHR, meh zha-PRAHN veet. | conversation: Yes, and French. I still make mistakes, but I learn fast. |  |
+| `bd3f3581d6` | vous parlez très bien. pourquoi est-ce que vous avez démissionné? | voo par-LAY treh byan. poor-KWA es kuh voo za-VAY day-mee-syo-NAY? | conversation: You speak very well. Why did you quit? |  |
+| `22717b93bd` | parce que j'ai déménagé ici. quels sont les horaires? | pars kuh zhay day-may-na-ZHAY ee-SEE. kel sohn lay zoh-REHR? | conversation: Because I moved here. What are the hours? |  |
+| `6229ad6a7a` | de huit heures à seize heures, du lundi au vendredi. un samedi de temps en temps. | duh weet TUHR a sez UHR, dew luhn-DEE oh vahn-druh-DEE. uhn sam-DEE duh tahn zahn tahn. | conversation: From eight to four, Monday to Friday. A Saturday now and then. |  |
+| `e7003982c6` | c'est parfait. et quel est le salaire? | say par-FEH. ay kel eh luh sa-LEHR? | conversation: That's perfect. And what's the salary? |  |
+| `37fdb9a0ca` | deux mille euros par mois, pour commencer. quand est-ce que vous pourriez commencer? | duh meel uh-ROH par mwa, poor ko-mahn-SAY. kahn es kuh voo poo-RYAY ko-mahn-SAY? | conversation: Two thousand euros a month, to start. When could you start? |  |
+| `a5bf4c5313` | la semaine prochaine, si vous voulez. | la suh-MEN pro-SHEN, see voo voo-LAY. | conversation: Next week, if you like. |  |
+| `079ec2f1d5` | très bien. on vous appelle demain. | treh byan. ohn voo za-PEL duh-MAN. | conversation: Very good. We'll call you tomorrow. |  |
+
+## Unit 47 · When something is wrong
+
+| File name | French | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `8c966bfb47` | j'aimerais parler au responsable | zhem-REH par-LAY oh reh-spohn-SABL | I'd like to speak to the manager |  |
+| `dc285cbe14` | parler au responsable | par-LAY oh reh-spohn-SABL | part of: I'd like to speak to the manager |  |
+| `8ea97ceb2d` | j'ai une réclamation | zhay ewn ray-kla-ma-SYOHN | I have a complaint |  |
+| `a951107645` | une réclamation | ewn ray-kla-ma-SYOHN | part of: I have a complaint |  |
+| `046e0e9c3a` | ce n'est pas ce que j'ai commandé | suh neh pa suh kuh zhay ko-mahn-DAY | this isn't what I ordered |  |
+| `9da1151d9d` | ce que j'ai commandé | suh kuh zhay ko-mahn-DAY | part of: this isn't what I ordered |  |
+| `e753ed7b61` | ce que je veux |  | example in the note for: this isn't what I ordered |  |
+| `6fbffce8e5` | vous m'avez fait payer trop cher | voo ma-VAY feh peh-YAY troh shehr | you charged me too much |  |
+| `e9cb43705b` | payer trop cher | peh-YAY troh shehr | part of: you charged me too much |  |
+| `c380f3e465` | j'aimerais être remboursée | zhem-REH etr rahn-boor-SAY | I'd like a refund |  |
+| `53c23325b8` | être remboursée | etr rahn-boor-SAY | part of: I'd like a refund |  |
+| `509acf8a81` | j'attends depuis une heure | zha-TAHN duh-PWEE zewn UHR | I've been waiting for an hour |  |
+| `a0c6e93ebc` | depuis une heure | duh-PWEE zewn UHR | part of: I've been waiting for an hour |  |
+| `9e4c224581` | il y a eu un malentendu | eel ee a ew uhn ma-lahn-tahn-DEW | there was a misunderstanding |  |
+| `2218bff6dc` | un malentendu | uhn ma-lahn-tahn-DEW | part of: there was a misunderstanding |  |
+| `845053cb9b` | vous pouvez me l'échanger? | voo poo-VAY muh lay-shahn-ZHAY? | can you exchange it for me? |  |
+| `89fd3cd141` | me l'échanger? | muh lay-shahn-ZHAY? | part of: can you exchange it for me? |  |
+| `f7ae67b07b` | il est arrivé cassé | ee leh ta-ree-VAY ka-SAY | it arrived broken |  |
+| `61131c2c1c` | cassé | ka-SAY | part of: it arrived broken |  |
+| `95d693c21e` | j'ai le ticket de caisse | zhay luh tee-KEH duh kes | I have the receipt here |  |
+| `200ddf75d1` | le ticket de caisse | luh tee-KEH duh kes | part of: I have the receipt here |  |
+| `8dfbee5a43` | comment est-ce qu'on peut régler ça? | ko-MAHN es kohn puh ray-GLAY sa? | how can we sort this out? |  |
+| `d73b9ec74a` | régler ça? | ray-GLAY sa? | part of: how can we sort this out? |  |
+| `475fd02b3b` | merci de votre patience | mehr-SEE duh votr pa-SYAHNS | thank you for your patience |  |
+| `98e5f6f9f1` | de votre patience | duh votr pa-SYAHNS | part of: thank you for your patience |  |
+| `d2915c7cb8` | bonjour, je peux vous aider? | bohn-ZHOOR, zhuh puh voo zeh-DAY? | conversation: Hello, can I help you? |  |
+| `9843b6a9f3` | bonjour. hier, j'ai acheté ce casque, et il ne marche pas. | bohn-ZHOOR. yehr, zhay ash-TAY suh kask, ay eel nuh marsh pa. | conversation: Hello. Yesterday I bought these headphones, and they don't work. |  |
+| `2e59b5513d` | c'est bizarre. vous l'avez chargé? | say bee-ZAR. voo la-VAY shar-ZHAY? | conversation: That's strange. Did you charge them? |  |
+| `d8d8109d3a` | oui, toute la nuit. j'ai le ticket de caisse. | wee, toot la NWEE. zhay luh tee-KEH duh kes. | conversation: Yes, all night. I have the receipt. |  |
+| `5dc81448b0` | voyons... regardez, ce n'est pas le ticket du casque. | vwa-YOHN... ruh-gar-DAY, suh neh pa luh tee-KEH dew kask. | conversation: Let's see... look, this isn't the receipt for the headphones. |  |
+| `3d4eba4cb6` | oh pardon, c'est celui-ci. et je crois que vous m'avez fait payer trop cher. | oh par-DOHN, say suh-lwee-SEE. ay zhuh krwa kuh voo ma-VAY feh peh-YAY troh shehr. | conversation: Oh, sorry, it's this one. And I think you charged me too much. |  |
+| `46893be87a` | vous avez raison, il y a eu une erreur. excusez-nous. | voo za-VAY reh-ZOHN, eel ee a ew ewn eh-RUHR. ek-skew-zay-NOO. | conversation: You're right, there was a mistake. We apologize. |  |
+| `7b728efa06` | ce n'est pas grave. comment est-ce qu'on peut régler ça? | suh neh pa grav. ko-MAHN es kohn puh ray-GLAY sa? | conversation: It's okay. How can we sort this out? |  |
+| `283510526a` | je vous l'échange, ou je vous rembourse. | zhuh voo lay-SHAHNZH, oo zhuh voo rahn-BOORS. | conversation: I can exchange them for you, or give you a refund. |  |
+| `76659ce03f` | je préfère que vous me l'échangiez, s'il vous plaît. | zhuh pray-FEHR kuh voo muh lay-shahn-ZHYAY, seel voo PLEH. | conversation: I'd rather you exchanged them, please. |  |
+| `e2bce47fa4` | bien sûr. voilà. merci de votre patience. | byan sewr. vwa-LA. mehr-SEE duh votr pa-SYAHNS. | conversation: Of course. Here you go. Thank you for your patience. |  |
+| `07e3615338` | merci à vous. j'espère que celui-ci va marcher! | mehr-SEE a voo. zhes-PEHR kuh suh-lwee-SEE va mar-SHAY! | conversation: Thank you. I hope these ones work! |  |
+
+## Unit 48 · At the doctor
+
+| File name | French | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `6ddd8afe60` | j'ai rendez-vous chez le médecin | zhay rahn-day-VOO sheh luh mayd-SAN | I have a doctor's appointment |  |
+| `8647eec6a8` | chez le médecin | sheh luh mayd-SAN | part of: I have a doctor's appointment |  |
+| `d6f6c69f5c` | vous avez mal depuis quand? | voo za-VAY mal duh-PWEE kahn? | how long has it been hurting? |  |
+| `dbb52b7dde` | ça me fait mal depuis hier | sa muh feh mal duh-PWEE yehr | it's been hurting since yesterday |  |
+| `a8b723f184` | depuis hier | duh-PWEE yehr | part of: it's been hurting since yesterday |  |
+| `8b081dacf8` | j'ai de la toux et de la fièvre | zhay duh la too ay duh la fyevr | I have a cough and a fever |  |
+| `0cff82fdad` | et de la fièvre | ay duh la fyevr | part of: I have a cough and a fever |  |
+| `d7c5f4e136` | j'ai la tête qui tourne | zhay la tet kee toorn | I'm dizzy |  |
+| `78268dcbe5` | je me suis tordu la cheville | zhuh muh swee tor-DEW la shuh-VEEY | I twisted my ankle |  |
+| `85003b3e76` | la cheville | la shuh-VEEY | part of: I twisted my ankle |  |
+| `14a7749254` | j'ai du mal à respirer | zhay dew mal a reh-spee-RAY | I have trouble breathing |  |
+| `0d9d7fc41a` | à respirer | a reh-spee-RAY | part of: I have trouble breathing |  |
+| `5b7efe54bd` | j'ai du mal à comprendre |  | example in the note for: I have trouble breathing |  |
+| `d932f160b1` | c'est grave? | say grav? | is it serious? |  |
+| `f9e3ebe5d3` | prenez un comprimé toutes les huit heures | pruh-NAY uhn kohn-pree-MAY toot lay weet UHR | take one tablet every eight hours |  |
+| `44aec01bee` | toutes les huit heures | toot lay weet UHR | part of: take one tablet every eight hours |  |
+| `69eab1c6b0` | je prends des antibiotiques | zhuh prahn day zahn-tee-byo-TEEK | I'm taking antibiotics |  |
+| `c1dbcf521e` | des antibiotiques | day zahn-tee-byo-TEEK | part of: I'm taking antibiotics |  |
+| `b8fc344f0a` | je me sens beaucoup mieux | zhuh muh sahn boh-KOO myuh | I feel much better |  |
+| `66ef533329` | beaucoup mieux | boh-KOO myuh | part of: I feel much better |  |
+| `2991e8cae5` | j'ai une assurance santé | zhay ewn a-sew-RAHNS sahn-TAY | I have health insurance |  |
+| `3aba4f3321` | une assurance santé | ewn a-sew-RAHNS sahn-TAY | part of: I have health insurance |  |
+| `db95bd84af` | entrez, je vous en prie. qu'est-ce qui vous arrive? | ahn-TRAY, zhuh voo zahn pree. kes kee voo za-REEV? | conversation: Come in, please. What's the matter? |  |
+| `c4a033ff32` | je me sens très mal, docteur. j'ai de la toux et de la fièvre. | zhuh muh sahn treh mal, dok-TUHR. zhay duh la too ay duh la fyevr. | conversation: I feel very ill, doctor. I have a cough and a fever. |  |
+| `ee9e8da793` | depuis lundi. et hier, j'avais la tête qui tournait. | duh-PWEE luhn-DEE. ay yehr, zha-VEH la tet kee toor-NEH. | conversation: Since Monday. And yesterday I was dizzy. |  |
+| `e863657245` | vous avez mal à la gorge? ouvrez la bouche, s'il vous plaît. | voo za-VAY mal a la gorzh? oo-VRAY la boosh, seel voo PLEH. | conversation: Does your throat hurt? Open your mouth, please. |  |
+| `ce4867e37b` | oui, et j'ai du mal à dormir. c'est grave? | wee, ay zhay dew mal a dor-MEER. say grav? | conversation: Yes, and I have trouble sleeping. Is it serious? |  |
+| `a0d60cafc2` | non, c'est une infection. vous êtes allergique à un médicament? | nohn, say tewn an-fek-SYOHN. voo zet a-lehr-ZHEEK a uhn may-dee-ka-MAHN? | conversation: No, it's an infection. Are you allergic to any medicine? |  |
+| `75de521a9c` | non, à rien. | nohn, a ryan. | conversation: No, to nothing. |  |
+| `a31aaaf19d` | bien. prenez un comprimé toutes les huit heures, pendant sept jours. | byan. pruh-NAY uhn kohn-pree-MAY toot lay weet UHR, pahn-DAHN set zhoor. | conversation: Good. Take one tablet every eight hours, for seven days. |  |
+| `f3b6673e14` | je peux aller travailler? | zhuh puh a-LAY tra-va-YAY? | conversation: Can I go to work? |  |
+| `0340bcb5e4` | il vaut mieux que vous vous reposiez deux ou trois jours. et buvez beaucoup d'eau. | eel voh myuh kuh voo voo ruh-poh-ZYAY duh oo trwa zhoor. ay bew-VAY boh-KOO doh. | conversation: You'd better rest for two or three days. And drink a lot of water. |  |
+| `ac7b96d7b3` | merci beaucoup. je dois revenir quand? | mehr-SEE boh-KOO. zhuh dwa ruh-vuh-NEER kahn? | conversation: Thank you very much. When do I have to come back? |  |
+| `c573a305c8` | si vous n'allez pas mieux dans trois jours, appelez-moi. | see voo na-LAY pa myuh dahn trwa zhoor, a-play-MWA. | conversation: If you're not better in three days, call me. |  |
+
+## Unit 49 · What did he say?
+
+| File name | French | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `feed59e209` | il m'a dit oui | eel ma dee wee | he told me yes |  |
+| `5a67bda06b` | il a dit qu'il venait | ee la dee keel vuh-NEH | he said he was coming |  |
+| `bddb5fc65e` | qu'il venait | keel vuh-NEH | part of: he said he was coming |  |
+| `617f3973ca` | elle m'a demandé si je voulais y aller | el ma duh-mahn-DAY see zhuh voo-LEH ee a-LAY | she asked me if I wanted to go |  |
+| `0ba5abbbc0` | si je voulais y aller | see zhuh voo-LEH ee a-LAY | part of: she asked me if I wanted to go |  |
+| `25e354b0dc` | je lui ai dit la vérité | zhuh lwee ay dee la vay-ree-TAY | I told him the truth |  |
+| `b2ccf888f9` | la vérité | la vay-ree-TAY | part of: I told him the truth |  |
+| `1bb4adf7fa` | on m'a dit que tu t'étais marié | ohn ma dee kuh tew tay-TEH ma-RYAY | I heard you got married (to a man) |  |
+| `bb6618c767` | tu t'étais marié | tew tay-TEH ma-RYAY | part of: I heard you got married |  |
+| `5e95f4851c` | on m'a dit que tu t'étais mariée | ohn ma dee kuh tew tay-TEH ma-RYAY | I heard you got married (to a woman) |  |
+| `138d8f432d` | tu t'étais mariée | tew tay-TEH ma-RYAY | part of: I heard you got married |  |
+| `068801a62a` | qu'est-ce qu'il t'a dit? | kes keel ta dee? | what did he tell you? |  |
+| `6aee1180ff` | il m'a demandé de l'attendre | eel ma duh-mahn-DAY duh la-TAHNDR | he asked me to wait for him |  |
+| `e7313abf30` | de l'attendre | duh la-TAHNDR | part of: he asked me to wait for him |  |
+| `65d25a861c` | d'après elle | da-PREH el | according to her |  |
+| `0c7d466cc6` | ne le dis à personne | nuh luh dee a pehr-SON | don't tell anyone |  |
+| `28a80f90d4` | à personne | a pehr-SON | part of: don't tell anyone |  |
+| `825d5aaabd` | je te le promets | zhuh tuh luh pro-MEH | I promise you |  |
+| `5efd156e63` | c'est un secret | say tuhn suh-KREH | it's a secret |  |
+| `e8dfef94ea` | tiens-moi au courant | tyan-MWA oh koo-RAHN | let me know |  |
+| `bde92435ae` | tu me diras |  | example in the note for: let me know |  |
+| `7ee211a67a` | tu es au courant? Thomas m'a dit qu'il allait se marier. | tew eh oh koo-RAHN? toh-MA ma dee kee la-LEH suh ma-RYAY. | conversation: Have you heard? Thomas told me he was getting married. |  |
+| `57cd07dfe4` | c'est pas vrai! il te l'a dit quand? | say pa vreh! eel tuh la dee kahn? | conversation: No way! When did he tell you? |  |
+| `544db0b2a3` | hier. il m'a demandé de ne le dire à personne. | yehr. eel ma duh-mahn-DAY duh nuh luh deer a pehr-SON. | conversation: Yesterday. He asked me not to tell anyone. |  |
+| `547067f275` | mais tu es en train de me le dire! | meh tew eh zahn tran duh muh luh deer! | conversation: But you're telling me! |  |
+| `8d54a05e4f` | toi, c'est différent. mais c'est un secret. ne le dis pas à Léa. | twa, say dee-fay-RAHN. meh say tuhn suh-KREH. nuh luh dee pa a lay-A. | conversation: You're different. But it's a secret. Don't tell Léa. |  |
+| `1d1a6e107a` | je te le promets. et sa mère, qu'est-ce qu'elle a dit? | zhuh tuh luh pro-MEH. ay sa mehr, kes kel a dee? | conversation: I promise. And his mother, what did she say? |  |
+| `067be1a0f4` | elle a dit qu'elle était très contente, mais qu'elle voulait rencontrer la fiancée. | el a dee kel ay-TEH treh kohn-TAHNT, meh kel voo-LEH rahn-kohn-TRAY la fee-yahn-SAY. | conversation: She said she was very happy, but that she wanted to meet the bride. |  |
+| `5daa498371` | elle ne la connaît pas? | el nuh la ko-NEH pa? | conversation: She hasn't met her? |  |
+| `7f7e2ac834` | non. d'après Thomas, sa mère est toujours occupée. | nohn. da-PREH toh-MA, sa mehr eh too-ZHOOR o-kew-PAY. | conversation: No. According to Thomas, his mother is always busy. |  |
+| `ff9bdb8434` | et le mariage, c'est quand? | ay luh ma-RYAZH, say kahn? | conversation: And when is the wedding? |  |
+| `487b95cb44` | en mai. il va nous inviter tous les deux. | ahn meh. eel va noo zan-vee-TAY too lay duh. | conversation: In May. He's going to invite us both. |  |
+| `b91044d2c6` | j'ai hâte! si tu as des nouvelles, tiens-moi au courant. | zhay aht! see tew a day noo-VEL, tyan-MWA oh koo-RAHN. | conversation: I can't wait! If you have any news, let me know. |  |
+
+## Unit 50 · Sharing your faith
+
+| File name | French | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `5a4a8b2e9a` | Jésus a changé ma vie | zhay-ZEW a shahn-ZHAY ma vee | Jesus changed my life |  |
+| `aebb13c8b6` | a changé ma vie | a shahn-ZHAY ma vee | part of: Jesus changed my life |  |
+| `7b896705e8` | avant, je me sentais seule | a-VAHN, zhuh muh sahn-TEH suhl | I used to feel alone |  |
+| `c69e9089aa` | je me sentais seule | zhuh muh sahn-TEH suhl | part of: I used to feel alone |  |
+| `cc260be2fb` | j'ai confiance en Dieu | zhay kohn-FYAHNS ahn dyuh | I trust God |  |
+| `2f11d4eb52` | en Dieu | ahn dyuh | part of: I trust God |  |
+| `31f4c6e12c` | comment est-ce que je peux prier pour toi? | ko-MAHN es kuh zhuh puh pree-YAY poor twa? | how can I pray for you? |  |
+| `b2b60fabf4` | prier pour toi? | pree-YAY poor twa? | part of: how can I pray for you? |  |
+| `168da3dc7d` | je prie pour ta famille | zhuh pree poor ta fa-MEEY | I'm praying for your family |  |
+| `64864a9f09` | pour ta famille | poor ta fa-MEEY | part of: I'm praying for your family |  |
+| `0a6be33a52` | que Dieu te donne la paix | kuh dyuh tuh don la peh | may God give you peace |  |
+| `dbc9eeef3c` | la paix | la peh | part of: may God give you peace |  |
+| `1d24ae1da9` | Dieu ne m'a jamais abandonnée | dyuh nuh ma zha-MEH a-bahn-do-NAY | God has never left me |  |
+| `46a4af37c5` | jamais abandonnée | zha-MEH a-bahn-do-NAY | part of: God has never left me |  |
+| `b6ea910c0e` | tu veux venir à l'église avec moi? | tew vuh vuh-NEER a lay-GLEEZ a-VEK mwa? | do you want to come to church with me? |  |
+| `0f6a060146` | avec moi? | a-VEK mwa? | part of: do you want to come to church with me? |  |
+| `958ead669e` | ce verset m'aide beaucoup | suh vehr-SEH med boh-KOO | this verse helps me a lot |  |
+| `c9666581b5` | m'aide beaucoup | med boh-KOO | part of: this verse helps me a lot |  |
+| `a3b49377a0` | Seigneur, nous te remercions | seh-NYUHR, noo tuh ruh-mehr-SYOHN | Lord, we thank you |  |
+| `1baf23f4d9` | nous te remercions | noo tuh ruh-mehr-SYOHN | part of: Lord, we thank you |  |
+| `3d84b6d9ed` | pardonne-nous | par-don-NOO | forgive us |  |
+| `85d94eaf9f` | pardonne-nous nos offenses |  | example in the note for: forgive us |  |
+| `e80d54e792` | au nom de Jésus | oh nohn duh zhay-ZEW | in the name of Jesus |  |
+| `ea6107ca62` | de Jésus | duh zhay-ZEW | part of: in the name of Jesus |  |
+| `5f53cb46e5` | bonjour, je crois qu'on ne se connaît pas. c'est ta première fois ici? | bohn-ZHOOR, zhuh krwa kohn nuh suh ko-NEH pa. say ta pruh-MYEHR fwa ee-SEE? | conversation: Hello, I don't think we've met. Is it your first time here? |  |
+| `318f3eefc6` | oui, une amie m'a invitée. j'ai beaucoup aimé la musique. | wee, ewn a-MEE ma an-vee-TAY. zhay boh-KOO eh-MAY la mew-ZEEK. | conversation: Yes, a friend invited me. I really liked the music. |  |
+| `f08b646e3e` | je suis contente que tu sois là. moi, je suis arrivée il y a cinq ans. | zhuh swee kohn-TAHNT kuh tew swa la. mwa, zhuh swee za-ree-VAY eel ee a san KAHN. | conversation: I'm glad you're here. I came five years ago. |  |
+| `919941acd1` | et pourquoi est-ce que tu es venu? | ay poor-KWA es kuh tew eh vuh-NEW? | conversation: And why did you come? |  |
+| `93287673e4` | avant, je me sentais très seule. un ami a prié pour moi, et Jésus a changé ma vie. | a-VAHN, zhuh muh sahn-TEH treh suhl. uh na-MEE a pree-YAY poor mwa, ay zhay-ZEW a shahn-ZHAY ma vee. | conversation: I used to feel very alone. A friend prayed for me, and Jesus changed my life. |  |
+| `57d88d9f68` | c'est beau. moi aussi, je crois en Dieu, mais parfois c'est difficile. | say boh. mwa oh-SEE, zhuh krwa ahn dyuh, meh par-FWA say dee-fee-SEEL. | conversation: That's beautiful. I believe in God too, but sometimes it's hard. |  |
+| `30f1ff33b7` | oui. mais Dieu ne m'a jamais abandonnée. je peux prier pour toi? | wee. meh dyuh nuh ma zha-MEH a-bahn-do-NAY. zhuh puh pree-YAY poor twa? | conversation: Yes. But God has never left me. Can I pray for you? |  |
+| `efef11261b` | oui, merci. mon père est malade. | wee, mehr-SEE. mohn pehr eh ma-LAD. | conversation: Yes, thank you. My father is sick. |  |
+| `7f3b7b50d0` | Seigneur, nous te prions pour ce père. donne-lui la santé, et donne la paix à sa famille. au nom de Jésus, amen. | seh-NYUHR, noo tuh pree-YOHN poor suh pehr. don-LWEE la sahn-TAY, ay don la peh a sa fa-MEEY. oh nohn duh zhay-ZEW, a-MEN. | conversation: Lord, we pray for this father. Give him health, and give peace to his family. In the name of Jesus, amen. |  |
+| `c42dfeff27` | amen. merci beaucoup, vraiment. | a-MEN. mehr-SEE boh-KOO, vreh-MAHN. | conversation: Amen. Thank you very much, really. |  |
+| `93e3277d5b` | de rien. tu veux venir manger avec nous? | duh ryan. tew vuh vuh-NEER mahn-ZHAY a-VEK noo? | conversation: You're welcome. Do you want to come and eat with us? |  |
+| `ad1a39cee2` | avec plaisir. | a-VEK pleh-ZEER. | conversation: I'd love to. |  |
+
 ## The alphabet
 
 | File name | French | Pronunciation | Meaning | Recorded |
@@ -951,3 +1414,28 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `2ab8df6791` | un homme a dit: "c'est votre portefeuille?" | uhn om a dee: "say votr port-FUHY?" | The lost wallet: A man said: “Is this your wallet?” |  |
 | `4f28a47cd0` | "oui! merci!" a dit Julie. | "wee! mehr-SEE!" a dee zhew-LEE. | The lost wallet: “Yes! Thank you!” said Julie. |  |
 | `606df014d2` | finalement, elle était contente. "Dieu merci!" | fee-nal-MAHN, el ay-TEH kohn-TAHNT. "dyuh mehr-SEE!" | The lost wallet: In the end she was happy. “Thank God!” |  |
+| `3d7bc97e16` | quand j'étais petite, je vivais dans un tout petit village. | kahn zhay-TEH puh-TEET, zhuh vee-VEH dahn zuhn too puh-TEE vee-LAZH. | When I was a girl: When I was a girl, I lived in a very small village. |  |
+| `5f895c79f6` | il n'y avait pas d'électricité, et le soir, mon père nous racontait des histoires. | eel nee a-VEH pa day-lek-tree-see-TAY, ay luh swar, mohn pehr noo ra-kohn-TEH day zees-TWAR. | When I was a girl: There was no electricity, and in the evening my father told us stories. |  |
+| `939b27d65c` | mes frères et moi, on marchait une heure pour aller à l'école. | may frehr ay mwa, ohn mar-SHEH ewn UHR poor a-LAY a lay-KOL. | When I was a girl: My brothers and I walked an hour to get to school. |  |
+| `5cda3e41c0` | un jour, il a commencé à pleuvoir, et la rivière est montée très vite. | uhn zhoor, ee la ko-mahn-SAY a pluh-VWAR, ay la ree-VYEHR eh mohn-TAY treh veet. | When I was a girl: One day it started to rain, and the river rose very fast. |  |
+| `92b226809e` | on ne pouvait pas rentrer, et un homme nous a ramenés sur son cheval. | ohn nuh poo-VEH pa rahn-TRAY, ay uh nom noo za ram-NAY sewr sohn shuh-VAL. | When I was a girl: We couldn't go home, and a man took us back on his horse. |  |
+| `8ed251e1b0` | aujourd'hui, il y a un pont, mais je me souviens encore de ce cheval. | oh-zhoor-DWEE, eel ee a uhn pohn, meh zhuh muh soo-VYAN ahn-KOR duh suh shuh-VAL. | When I was a girl: Today there's a bridge, but I still remember that horse. |  |
+| `42b4d5e6ee` | bonjour. il y a deux semaines, j'ai acheté une lampe dans votre magasin. | bohn-ZHOOR. eel ee a duh suh-MEN, zhay ash-TAY ewn lahnp dahn votr ma-ga-ZAN. | An email to a shop: Hello. Two weeks ago I bought a lamp in your shop. |  |
+| `51b5043d90` | on m'a dit qu'elle arrivait dans trois jours, mais elle est arrivée hier. | ohn ma dee kel a-ree-VEH dahn trwa zhoor, meh el eh ta-ree-VAY yehr. | An email to a shop: I was told it would arrive in three days, but it arrived yesterday. |  |
+| `6345144e27` | en plus, elle est cassée, et ce n'est pas la couleur que j'ai commandée. | ahn plews, el eh ka-SAY, ay suh neh pa la koo-LUHR kuh zhay ko-mahn-DAY. | An email to a shop: Besides, it's broken, and it isn't the color I ordered. |  |
+| `506d19caaa` | j'ai appelé deux fois, mais personne ne m'a aidée. | zhay a-PLAY duh fwa, meh pehr-SON nuh ma eh-DAY. | An email to a shop: I called twice, but nobody helped me. |  |
+| `495ae59c0f` | j'aimerais que vous me l'échangiez, ou que vous me remboursiez. | zhem-REH kuh voo muh lay-shahn-ZHYAY, oo kuh voo muh rahn-boor-SYAY. | An email to a shop: I'd like you to exchange it, or to refund me. |  |
+| `d04d764197` | merci de votre aide. Anne Martin | mehr-SEE duh votr ed. an mar-TAN | An email to a shop: Thank you for your help. Anne Martin |  |
+| `cb8b1b0cfb` | Nicolas était dans le bus quand il a vu un portefeuille par terre. | nee-koh-LA ay-TEH dahn luh bews kahn tee la vew uhn port-FUHY par tehr. | The wallet: Nicolas was on the bus when he saw a wallet on the floor. |  |
+| `cfad824e1b` | il y avait beaucoup d'argent, et la photo d'une famille. | eel ee a-VEH boh-KOO dar-ZHAHN, ay la foh-TOH dewn fa-MEEY. | The wallet: There was a lot of money, and the photo of a family. |  |
+| `8b686b5716` | un ami lui a dit: si j'étais toi, je ne dirais rien. | uh na-MEE lwee a dee: see zhay-TEH twa, zhuh nuh dee-REH ryan. | The wallet: A friend told him: if I were you, I wouldn't say anything. |  |
+| `835b7d7b2a` | mais Nicolas a cherché l'adresse, et il est allé à la maison le soir même. | meh nee-koh-LA a shehr-SHAY la-DRES, ay ee leh ta-LAY a la meh-ZOHN luh swar mem. | The wallet: But Nicolas looked for the address, and he went to the house that same evening. |  |
+| `278063eb97` | une dame a ouvert. quand elle a vu le portefeuille, elle a pleuré. | ewn dam a oo-VEHR. kahn tel a vew luh port-FUHY, el a pluh-RAY. | The wallet: A lady opened. When she saw the wallet, she cried. |  |
+| `8509a4ba81` | c'était l'argent pour l'opération de son fils. | say-TEH lar-ZHAHN poor lo-pay-ra-SYOHN duh sohn fees. | The wallet: It was the money for her son's operation. |  |
+| `da9a652373` | elle lui a demandé comment le remercier. il a dit: avec un café. | el lwee a duh-mahn-DAY ko-MAHN luh ruh-mehr-SYAY. ee la dee: a-VEK uhn ka-FAY. | The wallet: She asked him how to thank him. He said: with a coffee. |  |
+| `a04488f744` | chère Sarah, j'espère que tu vas bien, et ta famille aussi. | shehr sa-RA, zhes-PEHR kuh tew va byan, ay ta fa-MEEY oh-SEE. | News from a friend: Dear Sarah, I hope you're well, and your family too. |  |
+| `2888ead959` | ma mère est sortie de l'hôpital, Dieu merci. | ma mehr eh sor-TEE duh lo-pee-TAL, dyuh mehr-SEE. | News from a friend: My mother has come out of the hospital, thank God. |  |
+| `65a0d62f9d` | quand elle était malade, j'avais très peur, et je ne pouvais pas dormir. | kahn tel ay-TEH ma-LAD, zha-VEH treh puhr, ay zhuh nuh poo-VEH pa dor-MEER. | News from a friend: When she was sick, I was very afraid, and I couldn't sleep. |  |
+| `ab955ced83` | un soir, j'ai lu un verset: n'aie pas peur, car je suis avec toi. | uhn swar, zhay lew uhn vehr-SEH: nay pa puhr, kar zhuh swee a-VEK twa. | News from a friend: One evening I read a verse: do not be afraid, for I am with you. |  |
+| `ba4f66fc87` | depuis ce jour, je me sens en paix. je sais que tu as prié pour nous. | duh-PWEE suh zhoor, zhuh muh sahn zahn peh. zhuh seh kuh tew a pree-YAY poor noo. | News from a friend: Since that day I've felt at peace. I know you prayed for us. |  |
+| `93ec510c2c` | j'aimerais que tu viennes à Noël. tu nous manques! | zhem-REH kuh tew vyen a no-EL. tew noo mahnk! | News from a friend: I wish you could come at Christmas. We miss you! |  |
